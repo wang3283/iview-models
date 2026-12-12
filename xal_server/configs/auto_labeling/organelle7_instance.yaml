@@ -1,0 +1,32 @@
+# 2026-11-27 - 创建 - 细胞器实例分割 YOLO26m（7 类）
+# 2026-12-11 - 修改 - M5 置信度默认统一 0.25（与 EMview AI_DEFAULT_CONF_THRESHOLD 一致）
+model_id: organelle7_instance
+display_name: "细胞器实例分割"
+batch_processing_mode: "default"
+
+params:
+  model_path: "weights/emview/organelle7_yolo26m_1280.pt"
+  device: "cuda:0"
+  imgsz: 1280
+  show_boxes: false
+  conf_threshold: 0.25
+  iou_threshold: 0.70
+  epsilon_factor: 0.001
+
+widgets:
+  - name: button_run
+    value: null
+  - name: input_conf
+    value: null
+  - name: edit_conf
+    value: 0.25
+  - name: input_iou
+    value: null
+  - name: edit_iou
+    value: 0.70
+  - name: mask_fineness_slider
+    value: 10
+  - name: mask_fineness_value_label
+    value: null
+  - name: toggle_preserve_existing_annotations
+    value: false

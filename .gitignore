@@ -1,0 +1,9 @@
+# weights are archived on Zenodo, not in git
+*.pt
+*.pth
+*.onnx
+__pycache__/
+*.pyc
+.DS_Store
+runs/**/weights/
+data/
