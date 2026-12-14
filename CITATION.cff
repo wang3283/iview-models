@@ -1,60 +1,32 @@
 cff-version: 1.2.0
-message: "If you use these models or scripts, please cite the article below."
+message: "If you use these models or scripts, please cite the model weights (DOI below) and the accompanying article once it is published."
 title: "iview-models: task models and training scripts of the iView electron-microscopy platform"
 version: 1.0.0
-date-released: "YYYY-MM-DD"   # TODO: release date
+date-released: "2026-12-14"
 license: AGPL-3.0-only
-repository-code: "https://github.com/ORGANIZATION/iview-models"  # TODO: replace with the real repository URL
+repository-code: "https://github.com/wang3283/iview-models"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.TODO"   # TODO: Zenodo DOI of the weight files
+    value: "10.5281/zenodo.25184360"
     description: "Model weights (Zenodo)"
 authors:
   - family-names: Yuan
     given-names: Jing
-    orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: real ORCID
   - family-names: He
     given-names: Limin
-    orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: real ORCID
   - family-names: Wang
     given-names: Xutong
-    orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: real ORCID
   - family-names: Cao
     given-names: Jianbo
-    orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: real ORCID
   - family-names: Gao
     given-names: Pengfei
-    orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: real ORCID
   - family-names: Ma
     given-names: Yuxue
-    orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: real ORCID
   - family-names: Zhang
     given-names: Yilin
-    orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: real ORCID
 keywords:
   - electron microscopy
   - segmentation
   - organelles
   - cell wall
   - YOLO
-preferred-citation:
-  type: article
-  title: "TODO: article title"
-  journal: "Microscopy and Microanalysis"
-  doi: "TODO"
-  year: 2027   # TODO: confirm
-  authors:
-    - family-names: Yuan
-      given-names: Jing
-    - family-names: He
-      given-names: Limin
-    - family-names: Wang
-      given-names: Xutong
-    - family-names: Cao
-      given-names: Jianbo
-    - family-names: Gao
-      given-names: Pengfei
-    - family-names: Ma
-      given-names: Yuxue
-    - family-names: Zhang
-      given-names: Yilin

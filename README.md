@@ -1,18 +1,20 @@
 # iview-models
 
 Training scripts, training records, model cards and the model-service code for the two
-task models of the iView electron-microscopy platform:
+task models of the iView electron-microscopy platform (Huazhong Agricultural University).
+Accompanying manuscript: Yuan J, He L, Wang X, Cao J, Gao P, Ma Y, Zhang Y. *iView: A Web
+Platform for Calibrated Measurement, Segmentation and Replicate-Level Statistics in Plant
+Electron Microscopy*.
 
 | Model | Task | Card |
 |---|---|---|
 | `organelle7_yolo26m_1280.pt` | YOLO26m-seg instance segmentation, 7 organelle classes (TEM) | [model_cards/MODEL_CARD_organelle7.md](model_cards/MODEL_CARD_organelle7.md) |
 | `cell_wall_yolo26m_1280.pt` | YOLO26m-sem semantic segmentation of cell walls (TEM) | [model_cards/MODEL_CARD_cell_wall.md](model_cards/MODEL_CARD_cell_wall.md) |
 
-The weight files are **not** in this repository. They are archived separately
-(Zenodo DOI: `10.5281/zenodo.TODO`); see `SHA256SUMS` there.
+The weight files are **not** in this repository. They are archived on Zenodo:
+https://doi.org/10.5281/zenodo.25184360 (check them with `SHA256SUMS` there).
 
-The platform's statistics, morphometry, scale and serial-section code is released
-separately as `iview-core` (MIT).
+The rest of the iView platform is not part of this release.
 
 ## Contents
 
