@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0 (2026-12-14)
+
+- `xal_server/` now holds every file that the deployed model service adds to or changes
+  in upstream X-AnyLabeling-Server (commit 754887f): 14 more files (server and model-list
+  settings, configurations and registrations of other models). The API key, the platform
+  host and absolute paths were removed; see `SOURCES.tsv`.
+- `SOURCES.tsv`: `predict.py` entry corrected (line endings converted, content unchanged).
+
 ## 1.0.0 (2026-12-14)
 
 - First public release; same files as 1.0.0-rc1. README and CITATION.cff now give the

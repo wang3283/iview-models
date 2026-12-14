@@ -1,0 +1,21 @@
+# 2026-05-31 - 创建 - Qwen3-VL 文本 Grounding（Tier B/C，P2）
+# 开放词汇检测：params.text_prompt 多类别用 "." 分隔，如 "nucleus . mitochondrion"
+model_id: qwen3vl_grounding_transformers
+display_name: "Qwen3-VL Grounding (EMview 文本检测)"
+batch_processing_mode: "text_prompt"
+
+params:
+  backend: "transformers"
+  task: "grounding"
+  model_path: "Qwen/Qwen3-VL-2B-Instruct"
+  device: "auto"
+  max_new_tokens: 2048
+  repetition_penalty: 1.2
+
+widgets:
+  - name: button_send
+    value: null
+  - name: edit_text
+    value: null
+  - name: toggle_preserve_existing_annotations
+    value: false

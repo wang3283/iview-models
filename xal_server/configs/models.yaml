@@ -1,0 +1,8 @@
+# 2026-11-27 - 全图检测改为细胞壁语义分割 + 细胞器实例分割；交互模型保留
+enabled_models:
+- cell_wall_semantic
+- organelle7_instance
+- segment_anything_3
+- micro_sam_vit_b_em_organelles
+- sam2_hiera_tiny
+- sam2_hiera_base_plus

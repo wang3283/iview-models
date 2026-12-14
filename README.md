@@ -52,7 +52,10 @@ deployment of [X-AnyLabeling-Server](https://github.com/CVHub520/X-AnyLabeling-S
 weights in `weights/emview/`, and start the server as described upstream. See
 `xal_server/README.md`. The model ids are `organelle7_instance`, `cell_wall_semantic` and
 `micro_sam_vit_b_em_organelles`; SAM2.1 point/box prompting is registered by
-`emview_sam2_variants.py`. "EMview" in file and class names is the platform's internal
+`emview_sam2_variants.py`. Since 1.1.0 the folder also holds every other file that the
+deployed service adds or changes (server settings without the API key, the list of
+enabled models, configurations of other models); see `xal_server/README.md`. "EMview" in
+file and class names is the platform's internal
 development name.
 
 Platform deployment: Python 3.10, PyTorch 2.5.1, Ultralytics 8.4.57 (inference),

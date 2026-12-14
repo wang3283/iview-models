@@ -1,0 +1,31 @@
+# 2026-05-28 - 创建 - SAM2.1 Hiera Tiny 交互分割（Tier B，按需启用）
+# model_path 由 setup_xal_sam2.sh 写入绝对路径；device 使用 cuda:0（guard 已设置 CUDA_VISIBLE_DEVICES）
+model_id: sam2_hiera_tiny
+display_name: "SAM2.1 Hiera Tiny (EMview 交互)"
+batch_processing_mode: "default"
+
+params:
+  model_cfg: "sam2.1_hiera_t"
+  model_path: "weights/emview/sam2/sam2.1_hiera_tiny.pt"
+  device: "cuda:0"
+  show_boxes: false
+  show_masks: true
+  multimask_output: false
+  epsilon_factor: 0.001
+  cache_size: 6
+
+widgets:
+  - name: button_add_point
+    value: null
+  - name: button_remove_point
+    value: null
+  - name: button_add_rect
+    value: null
+  - name: button_clear
+    value: null
+  - name: button_finish_object
+    value: null
+  - name: mask_fineness_slider
+    value: 10
+  - name: mask_fineness_value_label
+    value: null
