@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 (2026-12-14)
+
+- New folder `platform_backend/`: the 13 platform back-end files that call Ultralytics or
+  prepare data for it, start training and publish trained models to the model service,
+  plus the model-service installation script and the ONNX export script. Server paths,
+  the platform host and two example model ids were replaced; see `SOURCES.tsv`.
+
 ## 1.1.0 (2026-12-14)
 
 - `xal_server/` now holds every file that the deployed model service adds to or changes

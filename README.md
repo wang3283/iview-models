@@ -1,7 +1,8 @@
 # iview-models
 
 Training scripts, training records, model cards and the model-service code for the two
-task models of the iView electron-microscopy platform (Huazhong Agricultural University).
+task models of the iView electron-microscopy platform (Huazhong Agricultural University),
+and the platform back-end code that uses Ultralytics.
 Accompanying manuscript: Yuan J, He L, Wang X, Cao J, Gao P, Ma Y, Zhang Y. *iView: A Web
 Platform for Calibrated Measurement, Segmentation and Replicate-Level Statistics in Plant
 Electron Microscopy*.
@@ -14,7 +15,7 @@ Electron Microscopy*.
 The weight files are **not** in this repository. They are archived on Zenodo:
 https://doi.org/10.5281/zenodo.25184360 (check them with `SHA256SUMS` there).
 
-The rest of the iView platform is not part of this release.
+Apart from `xal_server/` and `platform_backend/`, the source code of the iView platform is not part of this release.
 
 ## Contents
 
@@ -26,6 +27,7 @@ model_cards/            one card per weight file
 training/               dataset building, training, threshold search and test-split evaluation scripts
 runs/<model>/           Ultralytics args.yaml (all training arguments) and results.csv (per-epoch metrics)
 xal_server/             the files of the model service (an X-AnyLabeling-Server deployment) that iView adds or modifies
+platform_backend/       platform back-end modules that train and run YOLO models with Ultralytics
 ```
 
 ## Training scripts
@@ -61,11 +63,19 @@ development name.
 Platform deployment: Python 3.10, PyTorch 2.5.1, Ultralytics 8.4.57 (inference),
 sam2 1.1.0, micro_sam 1.8.2. Training: Python 3.13, Ultralytics 8.4.216.
 
+## Platform back-end code
+
+`platform_backend/` holds the back-end modules of the platform that call Ultralytics (the
+"train model" function, single-image YOLO inference, pretrained-weight handling), the
+modules that prepare data for them and publish trained models to the model service, and
+the model-service installation script. They import other platform modules that are not
+released, so they do not run on their own; see `platform_backend/README.md`.
+
 ## Licence
 
 GNU Affero General Public License v3.0 (see `LICENSE`). The model-service files are
-modifications of / additions to X-AnyLabeling-Server (AGPL-3.0); training and inference use
-Ultralytics (AGPL-3.0). See `NOTICE.md`.
+modifications of / additions to X-AnyLabeling-Server (AGPL-3.0); training and inference,
+including the platform back-end code in `platform_backend/`, use Ultralytics (AGPL-3.0). See `NOTICE.md`.
 
 ## Citation
 

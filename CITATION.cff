@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use these models or scripts, please cite the model weights (DOI below) and the accompanying article once it is published."
 title: "iview-models: task models and training scripts of the iView electron-microscopy platform"
-version: 1.1.0
+version: 1.2.0
 date-released: "2026-12-14"
 license: AGPL-3.0-only
 repository-code: "https://github.com/wang3283/iview-models"

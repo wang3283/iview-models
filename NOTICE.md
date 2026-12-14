@@ -33,6 +33,10 @@ This repository is distributed under the GNU Affero General Public License v3.0 
 
 - Project: https://github.com/ultralytics/ultralytics, licence AGPL-3.0.
 - Used to train both models (8.4.216) and to run them in the model service (8.4.57).
+- Imported by the platform back-end modules in `platform_backend/` (training of YOLO26
+  models in the platform, single-image inference, pretrained-weight download). These
+  modules are released under AGPL-3.0; the rest of the platform is not part of this
+  repository.
   The weight files record the Ultralytics licence string in their metadata.
 
 ## Other models used by the model service (not distributed here)
