@@ -15,7 +15,8 @@ Electron Microscopy*.
 The weight files are **not** in this repository. They are archived on Zenodo:
 https://doi.org/10.5281/zenodo.25184360 (check them with `SHA256SUMS` there).
 
-Apart from `xal_server/` and `platform_backend/`, the source code of the iView platform is not part of this release.
+The source code of the whole iView platform (web interface, server, database schema and model
+service) is published separately at https://github.com/wang3283/iview-platform.
 
 ## Contents
 

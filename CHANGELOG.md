@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased (2026-12-15)
+
+- README: the complete platform source code is now published at
+  https://github.com/wang3283/iview-platform.
+
 ## 1.2.0 (2026-12-14)
 
 - New folder `platform_backend/`: the 13 platform back-end files that call Ultralytics or
